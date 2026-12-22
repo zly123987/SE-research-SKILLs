@@ -162,7 +162,7 @@ Writing for top-tier SE venues.
 
 | Skill | Description |
 |-------|-------------|
-| **[se-paper-writing](15-se-paper-writing/)** | ICSE, FSE, ASE paper writing — modular section guides, LaTeX templates, reviewer checklists |
+| **[se-paper-writing](15-se-paper-writing/)** | ICSE, FSE, ASE paper writing with section guides, LaTeX templates, a [Humanizer Rewrite pass](15-se-paper-writing/common/rewrite.md), and author revisions |
 
 ### 16 - Rebuttal
 
@@ -179,6 +179,16 @@ Handling full major-revision cycles (revised PDF + response doc + new experiment
 | Skill | Description |
 |-------|-------------|
 | **[handling-major-revision](17-revision/SKILL.md)** | Response-doc structure, paper-edit discipline, diff-PDF generation, empirical follow-up patterns |
+
+### 18 - Pre-submission Peer Review
+
+Give an agent the complete, near-final paper and the review skill. It returns one read-only mock peer-review report, including a comparison with at least three verified relevant papers when available.
+
+| Skill | Description |
+|-------|-------------|
+| **[review](18-review/SKILL.md)** | Read-only mock review with venue criteria, related-work search, and targeted manuscript recommendations |
+
+To invoke it directly, ask an agent to use `18-review/SKILL.md` on the draft and give the target venue, year, and track if known.
 
 ---
 
@@ -261,7 +271,8 @@ SE-research-SKILLs/
 ├── 14-ai-ml-for-se/             🚧 planned
 ├── 15-se-paper-writing/         ✅ published
 ├── 16-rebuttal/                 ✅ published
-└── 17-revision/                 ✅ published
+├── 17-revision/                 ✅ published
+└── 18-review/                   ✅ published
 ```
 
 ## Use Cases

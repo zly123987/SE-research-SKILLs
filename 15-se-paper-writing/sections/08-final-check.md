@@ -348,6 +348,16 @@ exiftool -all= paper.pdf
 
 ---
 
+## 7. Mock Peer Review and Follow-through
+
+After post-processing, [Rewrite](../common/rewrite.md), and compilation, identify the exact draft for review. Give the [review skill](../../18-review/SKILL.md) the submission PDF and the available supplement or artifact, plus the venue, year, and track. If a separate reader is available, give it the submission materials and rubric for an independent reading.
+
+The reviewer delivers a recommendation, confidence, dimension-by-dimension feedback, a literature comparison covering at least three verified relevant works when available, and an issue log with evidence and suggested changes. Keep manuscript editing in the author workflow. If the user requests edits after review, use the [author revision guide](../common/author-follow-through.md) to prioritize decision-critical findings.
+
+After author revisions, rebuild the PDF, rerun the relevant checks for changed material, and verify the changes against the issue IDs in the review report.
+
+---
+
 ## Master Checklist
 
 ### Page Budget
@@ -396,5 +406,11 @@ exiftool -all= paper.pdf
 - [ ] LaTeX syntax errors auto-fixed
 - [ ] Paper recompiled after postprocessing
 - [ ] Visual overflow check passed (`--visual` flag, if Claude SDK available)
+
+### Mock Peer Review
+
+- [ ] The compiled draft was reviewed against the target track criteria or a stated generic rubric.
+- [ ] Each decision-critical issue has a disposition and supporting evidence or an explicit remaining gap.
+- [ ] Revised claims, results, and cross-references were verified in the rebuilt PDF.
 
 [← Conclusion](07-conclusion.md) | [Next: Artifact Repository →](09-artifact-repository.md)

@@ -1,0 +1,12 @@
+# Rewrite Research Prose with Humanizer
+
+Use the bundled [Humanizer v5.0.2 instructions and examples](../references/humanizer/upstream.md) for the Rewrite stage. They are copied from [blader/humanizer at the v5.0.2 release commit](https://github.com/blader/humanizer/blob/772ddef05eaca885ea74a24eb3ff56c96a200a3b/skills/humanizer/SKILL.md) with their [MIT license](../references/humanizer/LICENSE). Read the upstream guidance from the local copy. For research manuscripts, apply the rules below where the upstream guidance gives broader editorial latitude.
+
+## Run the rewrite
+
+1. Read the complete draft or section and enough surrounding material to establish the audience, claims, technical vocabulary, and the author's register. Use a supplied writing sample for style alone. For a complete submission, use the prose produced by the relevant automated LaTeX cleanup as the rewrite baseline.
+2. Apply Humanizer's prose checks to the requested scope. Prefer direct subjects and verbs, a clear connection between sentences, concrete wording already supported by the manuscript, and concise explanations suited to the target venue. Trim repeated framing and unsupported-sounding filler while preserving the precise meaning and the author's qualifications. Keep specialized terms when they carry technical meaning.
+3. Compare every changed passage to the source. Keep direct quotations, names, citation keys and attribution, link targets, equations, commands, labels, cross-references, data, results, and disclosures intact. Check populations, units, denominators, comparator, direction and magnitude of change, quantitative uncertainty, and causal strength. Draw facts and details only from supplied source material. Record an apparent technical error, absent evidence, or a claim needing a substantive change as an author query.
+4. For an authorized file rewrite, change the prose in the source and rebuild the rendered document. Check changed sections for valid references, equations, figure and table captions, and layout. For a pasted-text rewrite, return the revised text in the requested format. For a prose assessment, give anchored suggestions.
+
+Use the pass for editorial quality and follow the repository's [research integrity notice](../../CLAUDE.md#use--integrity-notice). For peer review of scientific content and comparison with related work, invoke the [review skill](../../18-review/SKILL.md).

@@ -29,6 +29,7 @@ Skills are organised into numbered categories representing the SE research lifec
 | `15-se-paper-writing/` | top-level `SKILL.md` + `templates/`, `sections/`, `checklists/` |
 | `16-rebuttal/` | `SKILL.md` (one-shot rebuttal to first-round reviews) |
 | `17-revision/` | `SKILL.md` + `templates/major_response_template.tex` (full major-revision cycle) |
+| `18-review/` | `SKILL.md` + `references/` (one read-only mock peer-review report per near-final paper) |
 
 **Planned but not yet on disk** (treat as "🚧 in progress" — do not fabricate paths):
 `03-code-generation/`, `05-mining-software-repos/`, `06-software-security/`, `07-dependency-management/`, `08-code-review-quality/`, `09-devops-cicd/`, `10-empirical-se/`, `12-software-architecture/`, `13-human-aspects-se/`, `14-ai-ml-for-se/`.

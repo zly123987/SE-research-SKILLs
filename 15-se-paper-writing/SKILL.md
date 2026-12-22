@@ -1,6 +1,6 @@
 ---
 name: se-paper-writing
-description: Write publication-ready papers for top-tier SE venues (ICSE, FSE, ASE, ISSTA, MSR, TSE, EMSE). Use when drafting papers from research projects, structuring empirical studies, preparing tool papers, or formatting camera-ready submissions. Includes LaTeX templates, reviewer guidelines, and SE-specific writing patterns.
+description: Write and rewrite papers for top-tier SE venues (ICSE, FSE, ASE, ISSTA, MSR, TSE, EMSE). Use when drafting research papers, structuring empirical studies, rewriting academic prose, or preparing submissions and camera-ready manuscripts. Includes LaTeX templates, a Humanizer-based rewrite pass, and a separate mock peer review workflow.
 version: 1.0.0
 author: SE Research Skills
 license: MIT
@@ -28,6 +28,7 @@ This skill is organized into modular files for easy reference:
 | Related Work | [sections/06-related-work.md](sections/06-related-work.md) | Organization, differentiation, depth |
 | Conclusion | [sections/07-conclusion.md](sections/07-conclusion.md) | Summary and future work |
 | **Final Check** | [sections/08-final-check.md](sections/08-final-check.md) | Whole-paper audit: page budget, reviewer focus, claim traceability, language quality |
+| **Mock Peer Review** | [../18-review/SKILL.md](../18-review/SKILL.md) | Independent review against the target track, with an evidence-grounded report and detailed issue log |
 | **Artifact Repo** | [sections/09-artifact-repository.md](sections/09-artifact-repository.md) | Standalone anonymous repo setup, README template, anonymization, GitHub push |
 
 ### Common Guidelines
@@ -36,6 +37,8 @@ This skill is organized into modular files for easy reference:
 | Paper Types | [common/paper-types.md](common/paper-types.md) | Technique, empirical, tool papers |
 | Venue Requirements | [common/venue-requirements.md](common/venue-requirements.md) | Page limits, formats per venue |
 | Writing Style | [common/writing-style.md](common/writing-style.md) | SE terminology, precision, avoiding overclaims |
+| **Rewrite** | [common/rewrite.md](common/rewrite.md) | Humanizer-based prose revision with technical meaning, evidence, and citations preserved |
+| Author Revisions | [common/author-follow-through.md](common/author-follow-through.md) | Triage feedback, make requested author edits, and verify evidence for each change |
 | Citations | [common/citations.md](common/citations.md) | Citation workflow, BibTeX validation |
 | Statistical Analysis | [common/statistics.md](common/statistics.md) | Tests, effect sizes, reporting |
 | Artifacts | [common/artifacts.md](common/artifacts.md) | Reproducibility packages, badges, Zenodo |
@@ -47,7 +50,7 @@ This skill is organized into modular files for easy reference:
 | LaTeX Templates | [templates/latex-templates.md](templates/latex-templates.md) | ACM, IEEE templates by venue |
 | Reviewer Checklist | [checklists/reviewer-checklist.md](checklists/reviewer-checklist.md) | What reviewers look for |
 | Submission Checklist | [checklists/submission-checklist.md](checklists/submission-checklist.md) | Pre-submission verification |
-| **Exemplar Patterns** | [Jump to section](#exemplar-writing-patterns-final-step) | Writing style from award-winning papers |
+| **Exemplar Patterns** | [Jump to section](#exemplar-writing-patterns) | Writing style from award-winning papers |
 
 ### Scripts & Automation
 | Script | File | Description |
@@ -64,11 +67,14 @@ This skill is organized into modular files for easy reference:
 Use this skill when:
 - **Starting from a research project** to write for SE venues
 - **Drafting technique papers** with tool evaluation
+- **Rewriting academic prose** using the [Rewrite guide](common/rewrite.md)
 - **Writing empirical studies** with statistical analysis
 - **Preparing tool/demo papers** for ICSE/ASE
 - **Formatting** for SE conference submission
 - **Converting** between venues (ICSE → FSE, etc.)
-- **Reviewing** SE papers (use checklists to evaluate others' work)
+- **Finalizing a complete draft** with a whole-paper check, mock peer review, and revision verification
+
+For a review-only task, use the [review skill](../18-review/SKILL.md).
 ---
 
 ## Core SE Paper Types
@@ -177,7 +183,7 @@ All top-tier SE venues expect:
 
 ---
 
-## Exemplar Writing Patterns (Final Step)
+## Exemplar Writing Patterns
 
 After completing your draft, verify it follows these patterns commonly observed in well-received SE papers at top venues. Each pattern is illustrated with a **generic template** rather than named paper quotes — adapt to your domain.
 
@@ -253,6 +259,13 @@ Read your abstract and introduction aloud. Ask:
 If any answer is unclear, revise until the narrative chain is tight.
 
 ---
+
+## Pre-submission workflow
+
+1. Complete the draft and run the relevant LaTeX post-processing checks.
+2. Use the [Rewrite guide](common/rewrite.md) to polish the prose with the bundled Humanizer instructions. Compile the PDF and run the [whole-paper check](sections/08-final-check.md) on the rendered manuscript.
+3. Run the [mock peer review](sections/08-final-check.md#7-mock-peer-review-and-follow-through) on the frozen draft. Provide the venue, year, track, and submission materials. The reviewer returns feedback supported by manuscript evidence and a comparison with related work.
+4. When the user requests revisions, use the [author revision guide](common/author-follow-through.md) to address the findings in a separate author pass. Recompile and verify the revised manuscript against the issue log.
 
 ## References
 
