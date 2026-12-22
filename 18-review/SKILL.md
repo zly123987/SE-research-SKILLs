@@ -10,7 +10,7 @@ metadata:
 
 # Review a Research Paper
 
-Read this skill, the [review checks](references/review-checks.md), and the complete near-final paper the user supplies. Review it as a fair, skeptical program-committee member. Return one mock peer-review report with a recommendation and detailed, actionable feedback. Keep the manuscript and its supporting materials read-only.
+Read this skill, the [review checks](references/review-checks.md), and the complete near-final paper the user supplies. Review it as a fair, skeptical program-committee member. Save one mock peer-review report at `review/review-report.md` in the manuscript project. Keep the manuscript and its supporting materials read-only.
 
 Keep unpublished drafts and their details inside the authorized review context. For a confidential submission, follow the venue's permission, AI-use, and confidentiality rules.
 
@@ -70,14 +70,13 @@ Use the most precise stable location available. Prefer page plus section and tab
 
 ## 5. Write the report
 
-1. **Scope and calibration.** Draft version, target and rubric, paper type, materials inspected, and the limits of the review.
-2. **Paper summary and strengths.** Brief neutral account of the contribution and concrete strengths that affect the decision.
-3. **Recommendation and confidence.** Name the decision-driving issues, the evidence behind them, and what would change the recommendation. Explain confidence using coverage and expertise. Give the strongest case for a more favorable judgment when the decision is close.
-4. **Criterion-by-criterion assessment.** Provide a short judgment per applicable criterion with strengths, weaknesses, and relevant issue IDs. Use criterion scores when the form calls for them or the user requests them.
-5. **Related-work comparison.** Give the search scope and coverage, then one entry per verified paper with a primary-source link, verified overlap and difference, implications for the draft, and any issue IDs. Mark uncertainty and explain whether an experimental comparison is relevant and feasible.
-6. **Major concerns.** Expand all decision-relevant findings. Put the strongest concern first and link each concern to its claim and issue IDs.
-7. **Questions for the authors.** Ask decision-relevant questions tied to issue IDs. State what answer or evidence would resolve each uncertainty.
-8. **Detailed issue log.** Include all findings, including minor and nit-level findings. Sort by manuscript location within each severity group when that helps authors make edits.
+Use the [report template](references/report-template.md). Keep its Markdown headings, order, and table columns. Replace every placeholder with review content. When a section has no findings, retain the heading and state that briefly. Use criterion scores when the form calls for them or the user requests them. If the recommendation is close, give the strongest case for a more favorable judgment. Include all findings in the issue log, ordered by severity and then manuscript location.
+
+### Save the report
+
+- Write a UTF-8 Markdown file named `review-report.md` in the manuscript project's `review/` folder. Use the paper's project root when known. Otherwise use the directory containing the supplied main manuscript. For an uploaded file without a usable project path, use the writable task output workspace as the root.
+- Create `review/` when needed. This path holds the latest report for the same paper. Before updating an existing report, check its manuscript field. Use a separate project root supplied by the user if the existing report belongs to another paper.
+- Verify the saved report and return its path with a brief decision summary. If there is no authorized writable output location, return the complete report in the same format and state that it could not be saved.
 
 ### Severity
 
@@ -115,7 +114,7 @@ Use a stable ID such as `R-01`. Include **severity, criterion, evidence status, 
 - Verify that every literature-based finding cites the primary-source evidence and names the affected manuscript passage. Mark comparisons based on limited access and scope the judgment accordingly.
 - For each proposed remedy, check whether it would answer the stated concern and whether a smaller analysis or narrower claim would suffice. Describe personal preferences as such. Keep venue obligations and methodological necessities grounded in a source or a claim-specific reason.
 - Reconcile scores, strengths, and concerns. Check that claim assessments and summary citations point to the correct issue IDs. Remove duplicated judgments and retain every location. Note any views that depend on unresolved information.
-- End with the highest-leverage suggestions and the evidence needed to reconsider the recommendation. Return the report as the review deliverable.
+- End with the highest-leverage suggestions and the evidence needed to reconsider the recommendation.
 
 ### Complete the final coverage check
 
@@ -126,3 +125,4 @@ Use a stable ID such as `R-01`. Include **severity, criterion, evidence status, 
 - [ ] Every major concern has an observable anchor and a feasible remedy or deciding question.
 - [ ] Every confirmed minor issue and nit has a findable location.
 - [ ] The recommendation names what evidence would let a reviewer raise or lower it.
+- [ ] The report follows the template and the saved file opens at `review/review-report.md` relative to the chosen root.

@@ -182,7 +182,7 @@ Handling full major-revision cycles (revised PDF + response doc + new experiment
 
 ### 18 - Pre-submission Peer Review
 
-Give an agent the complete, near-final paper and the review skill. It returns one read-only mock peer-review report, including a comparison with at least three verified relevant papers when available.
+Give an agent the complete, near-final paper and the review skill. It saves one mock peer-review report to `review/review-report.md` in the manuscript project, using the [report template](18-review/references/report-template.md). The report includes a comparison with at least three verified relevant papers when available.
 
 | Skill | Description |
 |-------|-------------|

@@ -352,7 +352,7 @@ exiftool -all= paper.pdf
 
 After post-processing, [Rewrite](../common/rewrite.md), and compilation, identify the exact draft for review. Give the [review skill](../../18-review/SKILL.md) the submission PDF and the available supplement or artifact, plus the venue, year, and track. If a separate reader is available, give it the submission materials and rubric for an independent reading.
 
-The reviewer delivers a recommendation, confidence, dimension-by-dimension feedback, a literature comparison covering at least three verified relevant works when available, and an issue log with evidence and suggested changes. Keep manuscript editing in the author workflow. If the user requests edits after review, use the [author revision guide](../common/author-follow-through.md) to prioritize decision-critical findings.
+The reviewer saves `review/review-report.md` in the manuscript project using the [report template](../../18-review/references/report-template.md). It includes a recommendation, confidence, dimension-by-dimension feedback, a literature comparison covering at least three verified relevant works when available, and an issue log with evidence and suggested changes. If the user requests edits after review, use the [author revision guide](../common/author-follow-through.md) to prioritize decision-critical findings.
 
 After author revisions, rebuild the PDF, rerun the relevant checks for changed material, and verify the changes against the issue IDs in the review report.
 
